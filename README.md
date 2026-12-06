@@ -32,3 +32,14 @@ Python script -> n8n Webhook -> Google Sheets (save lead) -> Gemini (write reply
 ## Note
 
 No API keys or credentials are stored in this repository. They are saved securely inside n8n.
+
+## Screenshots
+
+### n8n workflow
+![Workflow](1-workflow.png)
+
+### Successful executions
+![Executions](2-Executions.png)
+
+### Google Sheet (email column hidden)
+![Google Sheet](3-Sheets.png)

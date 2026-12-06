@@ -17,6 +17,10 @@ This project reduces manual data entry, improves response time, and demonstrates
 - Automatic email responses using Gmail.
 - Python script for sending test lead information.
 - Automated workflow execution and monitoring through n8n.
+- Unique Lead ID for every lead.
+- Retry on fail for the AI step (3 tries).
+- Error Alert workflow that emails me when a run fails.
+- Phone number validation on the website form (10 digits).
 
 ## Project Architecture
 
@@ -118,14 +122,6 @@ Configure the n8n webhook URL in `send_lead.py`, then run:
 python send_lead.py
 ```
 
-
-## Future Improvements
-
-- Add workflow error notifications.
-- Add CAPTCHA and server-side validation to prevent spam.
-- Store product selection and additional lead details in the CRM.
-- Add lead classification and priority scoring using AI.
-- Build a dashboard to monitor leads and workflow performance.
 
 ## Learning Outcomes
 
